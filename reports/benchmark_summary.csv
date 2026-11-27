@@ -1,0 +1,9 @@
+experiment,task,target_coverage,empirical_coverage,post_drift_coverage,avg_interval_width,mean_error,accepted_error,online_error_reduction_pct,rc_error_reduction_at_15pct,drift_alerts_fired,p50_latency_ms,p99_latency_ms,throughput_eps
+Synthetic Reg (Static Conformal),regression,0.9,0.8929,0.8517,5.418,1.2399,0.8951,27.81,19.69,0,0.495,0.899,1838.2
+Synthetic Reg (ACI),regression,0.9,0.8964,0.8983,6.5136,1.2399,0.9231,25.55,21.51,0,0.504,0.843,1949.5
+Synthetic Reg (ACI + ADWIN),regression,0.9,0.8793,0.8817,6.4232,1.2217,0.9174,24.91,21.23,18,0.514,0.906,1900.5
+Synthetic Reg (ACI + Delay D=50),regression,0.9,0.7721,0.6933,22.8094,1.753,1.4714,16.06,16.37,24,0.529,0.906,1859.4
+Bike Sharing (Static Conformal),regression,0.9,0.93,0.845,210.8349,35.2967,28.0114,20.64,12.5,0,0.533,1.184,1798.6
+Bike Sharing (ACI + ADWIN),regression,0.9,0.8843,0.88,158.9396,38.1181,33.8339,11.24,23.19,28,0.547,0.963,1784.7
+SEA Drift (ACI + Leveraging Bagging),classification,0.9,0.9207,0.885,1.44,0.2329,0.1838,21.05,17.72,3,0.455,1.024,2038.1
+Elec2 Price Shift (ACI + ADWIN),classification,0.9,0.9236,0.905,1.4193,0.2007,0.1559,22.33,20.45,0,0.514,1.032,1788.0
